@@ -82,6 +82,7 @@ src/
 │   │   └── middleware/
 │   ├── core/          # 核心設定 (_settings.py, _logger.py)
 │   ├── services/      # 業務邏輯
+│   ├── schema/        # 共用 Pydantic models（獨立於 api/schema）
 │   ├── db/            # 資料庫層 (models, ORM)
 │   ├── infra/         # 外部服務整合 (API clients, 第三方 SDK)
 │   └── utils/         # 工具函式
