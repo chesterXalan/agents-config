@@ -1,0 +1,57 @@
+{
+  "theme": "tokyo-night",
+  "display": {
+    "style": "capsule",
+    "padding": 0,
+    "colorCompatibility": "auto",
+    "autoWrap": true,
+    "lines": [
+      {
+        "segments": {
+          "model": {
+            "enabled": true
+          },
+          "directory": {
+            "enabled": true,
+            "style": "basename"
+          },
+          "git": {
+            "enabled": true,
+            "showWorkingTree": true,
+            "showOperation": true
+          },
+          "context": {
+            "enabled": true,
+            "displayStyle": "bar",
+            "showPercentageOnly": true
+          }
+        }
+      },
+      {
+        "segments": {
+          "metrics": {
+            "enabled": true,
+            "showDuration": true
+          },
+          "session": {
+            "enabled": true,
+            "type": "tokens"
+          },
+          "today": {
+            "enabled": true,
+            "type": "cost"
+          }
+        }
+      }
+    ]
+  },
+  "budget": {
+    "session": {
+      "warningThreshold": 80
+    }
+  },
+  "modelContextLimits": {
+    "sonnet": 1000000,
+    "opus": 200000
+  }
+}
