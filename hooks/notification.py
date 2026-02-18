@@ -16,10 +16,10 @@ from contextlib import suppress
 
 # ===== 設定區 =====
 SOUND_FILE = "/System/Library/Sounds/Purr.aiff"  # 音效檔案
-VOICE_TEXT = "欸欸～Claudeちゃん在呼喚你喵～ (=^･ω･^=)"  # TTS 文字
+VOICE_TEXT = "欸欸～Claudeちゃん在呼喚你～ (=^･ω･^=)"  # TTS 文字
 
-PERMISSION_PROMPT_TEXT = "拜託～給Claudeちゃん權限繼續喵 (´;ω;`)"
-IDLE_PROMPT_TEXT = "你跑去哪了？Claudeちゃん在等你喵～ (´・ω・`)"
+PERMISSION_PROMPT_TEXT = "拜託～給Claudeちゃん權限繼續 (´;ω;`)"
+IDLE_PROMPT_TEXT = "你跑去哪了？Claudeちゃん在等你～ (´・ω・`)"
 
 
 def _run(*args: str) -> None:

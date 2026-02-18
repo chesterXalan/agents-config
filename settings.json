@@ -1,6 +1,12 @@
 {
+  "language": "繁體中文",
   "permissions": {
     "defaultMode": "bypassPermissions"
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "statusLine": {
+    "type": "command",
+    "command": "claude-powerline"
   },
   "hooks": {
     "Notification": [
@@ -16,35 +22,31 @@
       }
     ]
   },
-  "statusLine": {
-    "type": "command",
-    "command": "claude-powerline"
-  },
   "enabledPlugins": {
     "mcp-agents@tbd-plugins": true,
     "dev-workflow@tbd-plugins": true,
     "gitea-workflow@tbd-plugins": true,
     "claude-code-wakatime@wakatime": true,
     "feature-dev@claude-code-plugins": true,
+    "ralph-loop@claude-plugins-official": true,
     "python-development@claude-code-workflows": true,
-    "code-documentation@claude-code-workflows": true,
+    "javascript-typescript@claude-code-workflows": true,
     "backend-development@claude-code-workflows": true,
     "frontend-mobile-development@claude-code-workflows": true,
-    "code-review-ai@claude-code-workflows": true,
-    "unit-testing@claude-code-workflows": true,
-    "code-refactoring@claude-code-workflows": true,
-    "error-debugging@claude-code-workflows": true,
-    "kubernetes-operations@claude-code-workflows": true,
-    "cicd-automation@claude-code-workflows": true,
-    "application-performance@claude-code-workflows": true,
-    "comprehensive-review@claude-code-workflows": true,
     "database-design@claude-code-workflows": true,
     "database-migrations@claude-code-workflows": true,
     "backend-api-security@claude-code-workflows": true,
     "frontend-mobile-security@claude-code-workflows": true,
+    "code-review-ai@claude-code-workflows": true,
+    "comprehensive-review@claude-code-workflows": true,
+    "code-documentation@claude-code-workflows": true,
     "documentation-generation@claude-code-workflows": true,
-    "javascript-typescript@claude-code-workflows": true,
-    "ralph-loop@claude-plugins-official": true
+    "unit-testing@claude-code-workflows": true,
+    "code-refactoring@claude-code-workflows": true,
+    "error-debugging@claude-code-workflows": true,
+    "application-performance@claude-code-workflows": true,
+    "kubernetes-operations@claude-code-workflows": true,
+    "cicd-automation@claude-code-workflows": true
   },
   "extraKnownMarketplaces": {
     "tbd-plugins": {
@@ -53,7 +55,5 @@
         "url": "git@git.thebarkingdog.tw:tbd/claude-code-marketplace.git"
       }
     }
-  },
-  "language": "繁體中文",
-  "skipDangerousModePermissionPrompt": true
+  }
 }
