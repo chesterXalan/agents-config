@@ -142,12 +142,13 @@ src/
 ```text
 ✨ feat: 新增使用者登入功能
 🐛 fix: 修復 WebSocket 連線中斷問題
-♻️ refactor: 重構音訊處理邏輯
-📝 docs: 更新 API 文件說明
 ⚡️ perf: 優化資料庫查詢效能
+♻️ refactor: 重構音訊處理邏輯
 🎨 style: 調整程式碼格式
-🧪 test: 新增單元測試
-🔧 chore: 更新依賴套件
+✅ test: 新增單元測試
+📝 docs: 更新 API 文件說明
+🧹 chore: 例行維護與雜務
+🔧 config: 變更設定檔
 🔖 bump: version X.X.X → X.X.X
 🧑‍💻 devxp: 改善開發體驗
 🔥 dump: 移除不需要的檔案
