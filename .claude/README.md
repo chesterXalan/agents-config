@@ -1,6 +1,6 @@
 # Claude Config
 
-Claude Code 個人設定備份
+Claude Code 設定細節
 
 ## 檔案對應
 
