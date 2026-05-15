@@ -1,0 +1,37 @@
+model = "gpt-5.5"
+model_reasoning_effort = "medium"
+
+# ===== MCP Servers =====
+
+[mcp_servers.gitea]
+command = "docker"
+args = ["run", "-i", "--rm", "-e", "GITEA_HOST", "-e", "GITEA_ACCESS_TOKEN", "docker.gitea.com/gitea-mcp-server"]
+
+[mcp_servers.gitea.env]
+GITEA_HOST = "https://git.example.com"
+GITEA_ACCESS_TOKEN = "<your-gitea-token>"
+
+[mcp_servers.mattermost]
+command = "/path/to/mattermost-plugin-agents/bin/mattermost-mcp-server"
+
+[mcp_servers.mattermost.env]
+MM_SERVER_URL = "https://mm.example.com"
+MM_ACCESS_TOKEN = "<your-mm-token>"
+
+[mcp_servers.redmine]
+command = "uvx"
+args = ["--from", "mcp-redmine==2026.01.13.152335", "--refresh-package", "mcp-redmine", "mcp-redmine"]
+
+[mcp_servers.redmine.env]
+REDMINE_URL = "https://redmine.example.com"
+REDMINE_API_KEY = "<your-redmine-key>"
+
+[mcp_servers.redmine.tools.redmine_request]
+approval_mode = "approve"
+
+[mcp_servers.redmine.tools.redmine_paths_list]
+approval_mode = "approve"
+
+[mcp_servers.chrome-devtools]
+command = "npx"
+args = ["chrome-devtools-mcp@latest"]

@@ -1,0 +1,80 @@
+{
+  "mcpServers": {
+    "git": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-server-git"]
+    },
+    "gitea": {
+      "type": "stdio",
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "GITEA_HOST", "-e", "GITEA_ACCESS_TOKEN", "docker.gitea.com/gitea-mcp-server"],
+      "env": {
+        "GITEA_HOST": "https://git.example.com",
+        "GITEA_ACCESS_TOKEN": "<your-gitea-token>"
+      }
+    },
+    "mattermost": {
+      "type": "stdio",
+      "command": "/path/to/mattermost-plugin-agents/bin/mattermost-mcp-server",
+      "env": {
+        "MM_SERVER_URL": "https://mm.example.com",
+        "MM_ACCESS_TOKEN": "<your-mm-token>"
+      }
+    },
+    "redmine": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "mcp-redmine==2026.01.13.152335", "--refresh-package", "mcp-redmine", "mcp-redmine"],
+      "env": {
+        "REDMINE_URL": "https://redmine.example.com",
+        "REDMINE_API_KEY": "<your-redmine-key>"
+      }
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["chrome-devtools-mcp@latest"]
+    },
+    "mcp-image": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-image@latest"],
+      "env": {
+        "GEMINI_API_KEY": "<your-gemini-key>",
+        "IMAGE_OUTPUT_DIR": "/Users/<you>/Pictures/gemini"
+      }
+    },
+    "openai-gpt-image": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/path/to/openai-gpt-image-mcp/dist/index.js"],
+      "env": {
+        "OPENAI_API_KEY": "<your-openai-key>"
+      }
+    },
+    "word": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "office-word-mcp-server", "word_mcp_server"]
+    },
+    "ppt": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "office-powerpoint-mcp-server", "ppt_mcp_server"]
+    },
+    "mcp-youtube-transcribe": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["/path/to/MCP-YouTube-Transcribe/run_server.sh"],
+      "env": {
+        "WHISPER_MODEL": "large-v3-turbo"
+      }
+    }
+  }
+}

@@ -16,7 +16,8 @@
 
 ## 檔案說明
 
-- `.claude/README.md`：Claude 設定細節
+- `.claude/README.md`：Claude 設定細節（含 MCP 安裝）
 - `.claude/CLAUDE.md`：Claude 對話與程式碼規範
+- `.codex/README.md`：Codex 設定細節（含 MCP 安裝）
 - `.codex/AGENTS.md`：Codex 對話與程式碼規範
 - `.gemini/GEMINI.md`：Gemini 對話與程式碼規範
