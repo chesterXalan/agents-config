@@ -19,11 +19,6 @@
             "enabled": true,
             "showWorkingTree": true,
             "showOperation": true
-          },
-          "context": {
-            "enabled": true,
-            "displayStyle": "bar",
-            "showPercentageOnly": true
           }
         }
       },
@@ -31,7 +26,7 @@
         "segments": {
           "metrics": {
             "enabled": true,
-            "showDuration": true
+            "showDuration": false
           },
           "session": {
             "enabled": true,
@@ -40,6 +35,11 @@
           "today": {
             "enabled": true,
             "type": "cost"
+          },
+          "context": {
+            "enabled": true,
+            "displayStyle": "filled",
+            "showPercentageOnly": true
           }
         }
       }
